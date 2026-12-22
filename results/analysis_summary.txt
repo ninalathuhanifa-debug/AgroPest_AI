@@ -1,0 +1,10 @@
+# Ringkasan hasil AgroPest AI (hasil run aktual)
+Run: 20261222_134615_878145
+Citra asli valid unik: 5488; kelas: 12; tambahan augmentasi kuota: 0.
+Data asli train/validation/test: 4390/549/549.
+Model pilihan berdasarkan validation loss: ResNet50 (0.3564).
+MobileNetV2: test accuracy=0.8852; macro precision=0.8775; macro recall=0.8786; macro F1=0.8770; ukuran=9.70 MB; training=325.4 detik; checkpoint=finetune.
+  Kelas dengan F1 terendah: beetle (0.7179); periksa confusion matrix dan contoh kesalahan.
+ResNet50: test accuracy=0.8962; macro precision=0.8933; macro recall=0.8868; macro F1=0.8866; ukuran=95.13 MB; training=505.7 detik; checkpoint=finetune.
+  Kelas dengan F1 terendah: beetle (0.7027); periksa confusion matrix dan contoh kesalahan.
+Hasil hanya berlaku untuk dataset dan split ini. Foto lapangan yang berbeda dapat menurunkan performa; hasil uji eksternal dilaporkan terpisah.

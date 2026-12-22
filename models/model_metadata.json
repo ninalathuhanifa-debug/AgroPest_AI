@@ -1,0 +1,59 @@
+{
+  "run_id": "20261222_134615_878145",
+  "source": "https://www.kaggle.com/datasets/vencerlanz09/agricultural-pests-image-dataset",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "input_dtype": "float32",
+  "input_range": [
+    0,
+    255
+  ],
+  "input_color": "RGB",
+  "resize": "bilinear",
+  "preprocessing": "embedded_per_model",
+  "class_names": [
+    "ants",
+    "bees",
+    "beetle",
+    "catterpillar",
+    "earthworms",
+    "earwig",
+    "grasshopper",
+    "moth",
+    "slug",
+    "snail",
+    "wasp",
+    "weevil"
+  ],
+  "num_classes": 12,
+  "recommended_model": "ResNet50",
+  "recommended_filename": "resnet50.keras",
+  "selection_criterion": "lowest validation loss",
+  "decision_threshold_demo": 0.6,
+  "tensorflow_version": "2.22.0",
+  "keras_version": "3.15.1",
+  "python_version": "3.13.18",
+  "seed": 42,
+  "batch_size": 32,
+  "head_epochs": 15,
+  "fine_epochs": 12,
+  "head_lr": 0.001,
+  "fine_lr": 1e-05,
+  "dataset_summary": {
+    "source": "https://www.kaggle.com/datasets/vencerlanz09/agricultural-pests-image-dataset",
+    "raw_candidates": 5494,
+    "invalid": 0,
+    "removed": 6,
+    "unique_valid_originals": 5488,
+    "num_classes": 12,
+    "original_train": 4390,
+    "validation": 549,
+    "test": 549,
+    "quota_augmented_train": 0,
+    "effective_train": 4390,
+    "effective_total": 5488
+  }
+}

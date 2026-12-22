@@ -1,0 +1,14 @@
+{
+  "model": "MobileNetV2",
+  "selected_phase": "finetune",
+  "validation_loss": 0.42576560378074646,
+  "validation_accuracy": 0.8670309782028198,
+  "best_transfer_loss": 0.4534218907356262,
+  "best_finetune_loss": 0.42576560378074646,
+  "parameters": 2273356,
+  "training_seconds": 325.380051163,
+  "model_size_mb": 9.702011,
+  "transfer_epochs": 14,
+  "finetune_epochs": 11,
+  "filename": "mobilenetv2.keras"
+}

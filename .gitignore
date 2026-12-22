@@ -1,0 +1,16 @@
+.venv/
+venv/
+.pdm-python
+.pdm-build/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+dataset/
+external/
+*.zip
+.DS_Store
+Thumbs.db
+# Model .keras dan hasil evaluasi diperlukan untuk deployment; jangan diabaikan.

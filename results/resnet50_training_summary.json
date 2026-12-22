@@ -1,0 +1,14 @@
+{
+  "model": "ResNet50",
+  "selected_phase": "finetune",
+  "validation_loss": 0.3564296066761017,
+  "validation_accuracy": 0.8870673775672913,
+  "best_transfer_loss": 0.38271796703338623,
+  "best_finetune_loss": 0.3564296066761017,
+  "parameters": 23612300,
+  "training_seconds": 505.68703381700004,
+  "model_size_mb": 95.12849,
+  "transfer_epochs": 15,
+  "finetune_epochs": 5,
+  "filename": "resnet50.keras"
+}

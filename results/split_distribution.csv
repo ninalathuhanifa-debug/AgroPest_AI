@@ -1,0 +1,13 @@
+label,train,validation,test
+ants,399,50,50
+bees,400,50,50
+beetle,332,42,41
+catterpillar,347,44,43
+earthworms,258,32,33
+earwig,372,46,47
+grasshopper,388,48,49
+moth,398,50,49
+slug,313,39,39
+snail,400,50,50
+wasp,397,50,50
+weevil,386,48,48

@@ -1,0 +1,14 @@
+{
+  "source": "https://www.kaggle.com/datasets/vencerlanz09/agricultural-pests-image-dataset",
+  "raw_candidates": 5494,
+  "invalid": 0,
+  "removed": 6,
+  "unique_valid_originals": 5488,
+  "num_classes": 12,
+  "original_train": 4390,
+  "validation": 549,
+  "test": 549,
+  "quota_augmented_train": 0,
+  "effective_train": 4390,
+  "effective_total": 5488
+}

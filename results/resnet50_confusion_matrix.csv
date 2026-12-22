@@ -1,0 +1,13 @@
+,ants,bees,beetle,catterpillar,earthworms,earwig,grasshopper,moth,slug,snail,wasp,weevil
+ants,49,0,0,0,0,0,1,0,0,0,0,0
+bees,0,49,0,0,0,0,1,0,0,0,0,0
+beetle,1,0,26,1,2,3,2,0,0,0,0,6
+catterpillar,0,2,3,29,1,3,4,0,0,0,1,0
+earthworms,0,0,0,1,28,1,2,0,1,0,0,0
+earwig,1,1,1,0,1,41,1,0,0,0,1,0
+grasshopper,0,1,0,0,0,1,47,0,0,0,0,0
+moth,0,0,0,0,0,0,0,49,0,0,0,0
+slug,0,1,1,2,3,1,0,0,31,0,0,0
+snail,0,0,0,0,0,0,1,0,1,48,0,0
+wasp,0,1,0,0,0,0,0,0,0,0,49,0
+weevil,0,0,2,0,0,0,0,0,0,0,0,46
