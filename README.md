@@ -558,7 +558,7 @@ Check memeriksa pemuatan model dan bentuk keluaran, sedangkan unit test memeriks
 | Aplikasi lokal | [localhost:8501](http://localhost:8501) |
 | Platform | [Streamlit Community Cloud](https://share.streamlit.io/) |
 | Main file | `app.py` |
-| Demo publik | Belum tersedia — tambahkan URL yang benar setelah deploy |
+| Demo publik | https://agropest-ai.streamlit.app/ |
 
 Langkah deployment:
 
